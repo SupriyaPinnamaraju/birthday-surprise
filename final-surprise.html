@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Final Surprise ✨</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/final-surprise.css">
+</head>
+
+<body>
+
+    <main class="universe">
+
+        <canvas id="starCanvas"></canvas>
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <div id="particles"></div>
+
+        <button id="musicToggle" class="music-toggle" aria-label="Toggle background music">
+            <span id="musicStatus">Music unavailable</span>
+        </button>
+
+        <audio id="backgroundMusic" loop>
+            <source src="assets/music/soft-instrumental.mp3" type="audio/mpeg">
+        </audio>
+
+        <section class="final-section">
+
+            <p class="final-eyebrow">THE UNIVERSE HAS ONE LAST THING TO SAY</p>
+
+            <h1 class="final-heading">
+                This Is Your <span>Special Day</span> ✨
+            </h1>
+
+            <div class="final-star">✦</div>
+
+            <div class="final-message-card">
+
+                <p class="final-recipient" id="finalRecipient">
+                    Annayya
+                </p>
+
+                <p class="final-message" id="finalMessage">
+                    May your life always shine brighter than the stars.
+                    May every dream find its way to you.
+                    And may you always remember how incredibly special you are.
+                </p>
+
+                <p class="final-signature">
+                    With endless love,
+                    <br>
+                    <span id="finalSender">Your Loving Sister</span> 💜
+                </p>
+
+            </div>
+
+            <button id="celebrateButton" class="celebrate-button">
+                Celebrate Your Special Day 🎉
+            </button>
+
+            <p id="celebrationMessage" class="celebration-message" hidden>
+                The world is brighter because you're in it! 💜
+            </p>
+
+            <p class="final-footer">
+                Made with love, just for you.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/final-surprise.js"></script>
+
+</body>
+</html>

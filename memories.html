@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051b">
+
+    <title>Our Beautiful Memories 💜</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/memories.css">
+</head>
+
+<body>
+
+    <div class="universe">
+
+        <canvas id="starCanvas"></canvas>
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <div id="particles"></div>
+
+        <!-- Music Toggle -->
+        <button id="musicToggle" class="music-toggle" type="button">
+            <span class="music-icon">♫</span>
+            <span id="musicStatus">Music Off</span>
+        </button>
+
+        <audio
+            id="backgroundMusic"
+            src="assets/music/soft-instrumental.mp3"
+            loop>
+        </audio>
+
+        <!-- Memories Experience -->
+        <main class="memories-section">
+
+            <p class="memories-eyebrow">
+                ✦ A COLLECTION OF BEAUTIFUL MOMENTS ✦
+            </p>
+
+            <h1>Every Picture Holds a Story</h1>
+
+            <p class="memories-description">
+                Some moments pass, but the memories stay forever.
+                Here are a few little pieces of magic.
+            </p>
+
+            <!-- Memory Gallery -->
+            <div class="memory-gallery">
+
+                <article class="memory-card" data-memory="1">
+
+                    <div class="memory-photo">
+    <img src="assets/images/memory1.jpg" alt="Our college memories">
+</div>
+
+                    <div class="memory-caption">
+                        <h2>A Beautiful Beginning</h2>
+                        <p>Every wonderful story starts somewhere, our Story starts at College.</p>
+                    </div>
+
+                    <button class="memory-open" type="button">
+                        Open Memory ✨
+                    </button>
+
+                </article>
+
+
+                <article class="memory-card" data-memory="2">
+
+                    <div class="memory-photo">
+    <img src="assets/images/memory2.jpg" alt="Our Rakhi memories">
+</div>
+
+                    <div class="memory-caption">
+                        <h2>Little Moments</h2>
+                        <p>The simplest moments become the best memories, First time tying Rakhi to your Hand.</p>
+                    </div>
+
+                    <button class="memory-open" type="button">
+                        Open Memory ✨
+                    </button>
+
+                </article>
+
+
+                <article class="memory-card" data-memory="3">
+
+                    <div class="memory-photo">
+    <img src="assets/images/memory3.jpg" alt="Our special moments">
+</div>
+
+                    <div class="memory-caption">
+                        <h2>Forever Treasured</h2>
+                        <p>Some memories deserve to last forever, like the bond we shared.</p>
+                    </div>
+
+                    <button class="memory-open" type="button">
+                        Open Memory ✨
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- Memory Popup -->
+            <div class="memory-modal" id="memoryModal" hidden>
+
+                <div class="memory-modal-content">
+
+                    <button
+                        class="memory-close"
+                        id="closeMemory"
+                        type="button"
+                        aria-label="Close memory">
+
+                        ×
+
+                    </button>
+
+                    <div class="modal-photo" id="modalPhoto"></div>
+
+                    <h2 id="modalTitle"></h2>
+
+                    <p id="modalMessage"></p>
+
+                </div>
+
+            </div>
+
+            <!-- Continue -->
+            <div class="memories-footer">
+
+                <p>
+                    And the most beautiful memories are still waiting to be made...
+                </p>
+
+                <button
+                    class="memories-continue"
+                    id="continueToLetter"
+                    type="button">
+
+                    One Last Thing for You →
+
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+
+</body>
+
+</html>

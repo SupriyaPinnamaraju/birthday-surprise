@@ -1,0 +1,251 @@
+
+/* =====================================
+   MAGICAL WISH PAGE
+===================================== */
+
+.wish-section {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    width: 100%;
+    padding: 110px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.wish-stars {
+    color: #f4d58d;
+    font-size: 28px;
+    letter-spacing: 12px;
+    margin-bottom: 20px;
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+.wish-eyebrow {
+    color: #f4d58d;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+}
+
+.wish-section h1 {
+    max-width: 850px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(42px, 7vw, 75px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #fff8ff;
+    text-shadow: 0 0 30px rgba(189, 165, 255, 0.5);
+    animation: fadeInUp 1.2s ease both;
+}
+
+/* =====================================
+   DECORATIVE DIVIDER
+===================================== */
+
+.wish-divider {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #f4d58d;
+    font-size: 20px;
+    margin: 25px 0;
+}
+
+.wish-divider span {
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #f4d58d,
+        transparent
+    );
+}
+
+/* =====================================
+   MESSAGE CARD
+===================================== */
+
+.wish-card {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 40px;
+    border: 1px solid rgba(244, 213, 141, 0.35);
+    border-radius: 25px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(49, 30, 83, 0.85),
+        rgba(16, 10, 40, 0.9)
+    );
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 0 35px rgba(189, 165, 255, 0.12),
+        inset 0 0 30px rgba(189, 165, 255, 0.05);
+
+    animation: wishCardReveal 1.5s ease both;
+}
+
+@keyframes wishCardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.wish-greeting {
+    color: rgba(255, 248, 255, 0.75);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#wishRecipient {
+    display: inline-block;
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.wish-card h2 {
+    color: #d9c5ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(27px, 5vw, 39px);
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.wish-message {
+    max-width: 510px;
+    margin: 0 auto;
+    color: rgba(255, 248, 255, 0.85);
+    font-size: 14px;
+    line-height: 2.1;
+    font-weight: 300;
+}
+
+.wish-final {
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    font-style: italic;
+    margin: 25px 0;
+}
+
+.wish-signature {
+    color: rgba(255, 248, 255, 0.65);
+    font-size: 12px;
+    line-height: 2;
+    margin-top: 30px;
+}
+
+#wishSender {
+    display: block;
+    color: #d9c5ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    font-style: italic;
+}
+
+/* =====================================
+   CONTINUE BUTTON
+===================================== */
+
+.wish-bottom {
+    margin-top: 35px;
+}
+
+.wish-bottom p {
+    color: rgba(255, 248, 255, 0.65);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.wish-continue {
+    padding: 15px 32px;
+    border: 1px solid rgba(244, 213, 141, 0.7);
+    border-radius: 50px;
+
+    background: linear-gradient(
+        135deg,
+        #bda5ff,
+        #8057bd
+    );
+
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 25px rgba(189, 165, 255, 0.3);
+
+    transition: all 0.3s ease;
+}
+
+.wish-continue:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 35px rgba(244, 213, 141, 0.35);
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .wish-section {
+        padding: 100px 16px 50px;
+    }
+
+    .wish-eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .wish-card {
+        padding: 35px 22px;
+        border-radius: 20px;
+    }
+
+    .wish-message {
+        font-size: 12px;
+        line-height: 2;
+    }
+
+    .wish-final {
+        font-size: 22px;
+    }
+
+    .wish-divider span {
+        width: 40px;
+    }
+
+    .wish-continue {
+        padding: 14px 23px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wish-stars,
+    .wish-card,
+    .wish-section h1 {
+        animation: none;
+    }
+}

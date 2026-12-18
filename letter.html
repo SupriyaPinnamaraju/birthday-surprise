@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Letter From My Heart 💌</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/letter.css">
+</head>
+
+<body>
+
+    <main class="universe">
+
+        <canvas id="starCanvas"></canvas>
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <div id="particles"></div>
+
+        <button id="musicToggle" class="music-toggle" aria-label="Toggle background music">
+            <span id="musicStatus">Music unavailable</span>
+        </button>
+
+        <audio id="backgroundMusic" loop>
+            <source src="assets/music/soft-instrumental.mp3" type="audio/mpeg">
+        </audio>
+
+        <section class="letter-section">
+
+            <p class="letter-eyebrow">A LITTLE SOMETHING FROM THE HEART</p>
+
+            <h1 class="letter-heading">
+                A Letter Just for <span id="letterRecipient">You</span>
+            </h1>
+
+            <p class="letter-description">
+                Some feelings are too special to be expressed in a few words.
+                So here's a little letter written just for you.
+            </p>
+
+            <div class="envelope-scene" id="envelopeScene">
+
+                <div class="letter-envelope" id="letterEnvelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-paper" id="letterPaper">
+                        <p class="letter-greeting">
+                            My Dearest <span id="letterName">Annayya</span>,
+                        </p>
+
+                        <p class="letter-content" id="letterMessage">
+                            Happy Birthday to the most amazing Brother in my life.
+
+    Mana journey college lo classmates la start ayyi, Nv nannu first time chelli ani pilichaka brother and sister ga marindi.
+    Adi neku kuda teliyadu, mana 3 years of college life lo mostly manam oka 10 times matladukuni vuntam adi kuda something related to college stuff.
+    Three years kanisam neku na name kuda teliyadu. Finally on our last day of college neku telisindi nenu ninnu brother la feel avutunna ani.
+    From then you treated me like your sister. College aipoindi but ne number na daggara ledu na number ne daggara ledu.
+    First time nenu 2023 Rakshabandan ki message chesanu, Appatinunchi manam maladukovadam start ayyindi. I'm really lucky to have a brother like you.
+    First time 2025 lo neku nenu rakhi kattanu. Ee year Rakhi kosam nv hyd vaddam anukunnav surprise ivvadaniki adi aite life lo marchipolenu.
+
+    Thank you for being my brother.
+
+    Once again Happy Birthday Annayya...
+    
+
+    
+                        </p>
+
+                        <p class="letter-closing">
+                            With lots of love,
+                            <br>
+                            <span id="letterSender">Your Loving Sister</span> ♡
+                        </p>
+                    </div>
+
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal">♡</div>
+
+                </div>
+
+            </div>
+
+            <button id="openLetter" class="letter-button">
+                Open Your Letter 💌
+            </button>
+
+            <button id="continueToFinal" class="letter-button" hidden>
+                One Last Surprise ✨
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/letter.js"></script>
+
+</body>
+</html>

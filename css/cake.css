@@ -1,0 +1,392 @@
+
+/* =====================================
+   BIRTHDAY CAKE EXPERIENCE
+===================================== */
+
+.cake-section {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 60px;
+    overflow: hidden;
+}
+
+.cake-eyebrow {
+    color: #f4d58d;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 12px;
+    animation: fadeIn 1s ease forwards;
+}
+
+.cake-section h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(48px, 8vw, 76px);
+    font-weight: 500;
+    color: #fff8ff;
+    margin: 0;
+    text-shadow: 0 0 25px rgba(189, 165, 255, 0.5);
+}
+
+.cake-description {
+    color: rgba(255, 248, 255, 0.75);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 430px;
+    margin: 12px auto 0;
+}
+
+/* =====================================
+   CAKE SCENE
+===================================== */
+
+.cake-scene {
+    position: relative;
+    width: 340px;
+    height: 340px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin: 15px auto 5px;
+}
+
+.cake-glow {
+    position: absolute;
+    width: 260px;
+    height: 190px;
+    bottom: 30px;
+    background: rgba(189, 165, 255, 0.2);
+    filter: blur(65px);
+    border-radius: 50%;
+    transition: background 1s ease;
+}
+
+/* =====================================
+   CANDLES
+===================================== */
+
+.candles {
+    position: absolute;
+    top: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 35px;
+    z-index: 5;
+}
+
+.candle {
+    position: relative;
+    width: 13px;
+    height: 65px;
+}
+
+.candle-middle {
+    height: 78px;
+}
+
+.candle-body {
+    position: absolute;
+    bottom: 0;
+    width: 13px;
+    height: 100%;
+    border-radius: 4px;
+    background: repeating-linear-gradient(
+        45deg,
+        #f4d58d,
+        #f4d58d 5px,
+        #fff0c4 5px,
+        #fff0c4 10px
+    );
+    box-shadow: 0 0 10px rgba(244, 213, 141, 0.2);
+}
+
+.wick {
+    position: absolute;
+    width: 3px;
+    height: 9px;
+    background: #38202a;
+    top: -7px;
+    left: 5px;
+    z-index: 2;
+}
+
+/* =====================================
+   FLAMES
+===================================== */
+
+.flame {
+    position: absolute;
+    width: 15px;
+    height: 25px;
+    background: radial-gradient(
+        ellipse at bottom,
+        #fff9bb 0%,
+        #ffd166 35%,
+        #ff8c42 70%,
+        transparent 100%
+    );
+    border-radius: 50% 50% 45% 45%;
+    top: -31px;
+    left: -1px;
+    transform-origin: center bottom;
+    animation: flameFlicker 0.6s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 9px #ffbb55);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+@keyframes flameFlicker {
+    from {
+        transform: rotate(-5deg) scale(0.95);
+    }
+
+    to {
+        transform: rotate(5deg) scale(1.08);
+    }
+}
+
+/* =====================================
+   CAKE BODY
+===================================== */
+
+.cake {
+    position: relative;
+    width: 240px;
+    height: 160px;
+    z-index: 3;
+}
+
+.cake-top {
+    position: absolute;
+    top: 0;
+    width: 240px;
+    height: 45px;
+    background: linear-gradient(
+        135deg,
+        #f5d8ff,
+        #c69aff,
+        #9a6bd8
+    );
+    border-radius: 50%;
+    z-index: 3;
+    box-shadow: 0 0 20px rgba(189, 165, 255, 0.4);
+}
+
+.icing {
+    position: absolute;
+    top: 13px;
+    left: 0;
+    width: 100%;
+    height: 22px;
+    background: #fff0fa;
+    border-radius: 50%;
+}
+
+.cake-middle {
+    position: absolute;
+    top: 22px;
+    width: 240px;
+    height: 75px;
+    background: linear-gradient(
+        90deg,
+        #8e62b8,
+        #c69aff,
+        #8e62b8
+    );
+    border-radius: 0 0 15px 15px;
+    z-index: 2;
+}
+
+.cake-bottom {
+    position: absolute;
+    bottom: 0;
+    left: -10px;
+    width: 260px;
+    height: 65px;
+    background: linear-gradient(
+        90deg,
+        #5b357f,
+        #a77bdb,
+        #5b357f
+    );
+    border-radius: 10px 10px 20px 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cake-decoration {
+    position: absolute;
+    top: 48px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    color: #ffe7a3;
+    font-size: 22px;
+    z-index: 4;
+}
+
+/* =====================================
+   CAKE PLATE
+===================================== */
+
+.cake-plate {
+    position: absolute;
+    bottom: 0;
+    width: 300px;
+    height: 18px;
+    background: linear-gradient(
+        90deg,
+        #9d83c9,
+        #eee0ff,
+        #9d83c9
+    );
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.cake-instruction {
+    color: rgba(255, 248, 255, 0.8);
+    font-size: 13px;
+    margin: 8px 0 20px;
+    line-height: 1.8;
+}
+
+.cake-button {
+    border: 1px solid rgba(244, 213, 141, 0.7);
+    background: linear-gradient(
+        135deg,
+        #bda5ff,
+        #8057bd
+    );
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(189, 165, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.cake-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px rgba(244, 213, 141, 0.4);
+}
+
+.cake-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.wish-button {
+    margin-top: 5px;
+}
+
+/* =====================================
+   SURPRISE MESSAGE
+===================================== */
+
+.cake-surprise {
+    max-width: 480px;
+    width: 100%;
+    padding: 25px 20px;
+    margin-top: 30px;
+    border: 1px solid rgba(244, 213, 141, 0.35);
+    border-radius: 20px;
+    background: rgba(40, 23, 72, 0.7);
+    backdrop-filter: blur(12px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.cake-surprise h2 {
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.cake-surprise p {
+    color: rgba(255, 248, 255, 0.85);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.continue-button {
+    margin-top: 15px;
+}
+
+/* =====================================
+   CANDLE EXTINGUISH ANIMATION
+===================================== */
+
+.cake-scene.candles-off .flame {
+    opacity: 0;
+    transform: scale(0) translateY(10px);
+}
+
+.cake-scene.candles-off .cake-glow {
+    background: rgba(244, 213, 141, 0.35);
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .cake-section {
+        padding: 90px 15px 40px;
+    }
+
+    .cake-description {
+        font-size: 12px;
+    }
+
+    .cake-scene {
+        transform: scale(0.88);
+        margin-top: 0;
+        margin-bottom: -15px;
+    }
+
+    .cake-section h1 {
+        font-size: 52px;
+    }
+
+    .cake-surprise h2 {
+        font-size: 25px;
+    }
+
+    .cake-button {
+        padding: 13px 23px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flame {
+        animation: none;
+    }
+}
+
+/* Candles should initially be unlit */
+
+.flame {
+    opacity: 0;
+}
+
+/* Show flames only after lighting */
+
+.cake-scene.candles-lit .flame {
+    opacity: 1;
+}

@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051b">
+
+    <title>Make a Wish | Birthday Universe 💜</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/cake.css">
+</head>
+
+<body>
+
+    <div class="universe">
+
+        <canvas id="starCanvas"></canvas>
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <div id="particles"></div>
+
+        <!-- Music Toggle -->
+        <button id="musicToggle" class="music-toggle" type="button">
+            <span class="music-icon">♫</span>
+            <span id="musicStatus">Music Off</span>
+        </button>
+
+        <audio
+            id="backgroundMusic"
+            src="assets/music/soft-instrumental.mp3"
+            loop>
+        </audio>
+
+        <main class="cake-section">
+
+            <p class="cake-eyebrow">
+                ✦ YOUR MAGICAL MOMENT ✦
+            </p>
+
+            <h1>Make a Wish</h1>
+
+            <p class="cake-description">
+                A thousand stars are shining tonight,
+                but this moment belongs entirely to you.
+            </p>
+
+            <!-- Birthday Cake -->
+            <div class="cake-scene" id="cakeScene">
+
+                <div class="cake-glow"></div>
+
+                <!-- Candles -->
+                <div class="candles">
+
+                    <div class="candle">
+                        <div class="flame" id="flame1"></div>
+                        <div class="wick"></div>
+                        <div class="candle-body"></div>
+                    </div>
+
+                    <div class="candle candle-middle">
+                        <div class="flame" id="flame2"></div>
+                        <div class="wick"></div>
+                        <div class="candle-body"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame" id="flame3"></div>
+                        <div class="wick"></div>
+                        <div class="candle-body"></div>
+                    </div>
+
+                </div>
+
+                <!-- Cake -->
+                <div class="cake">
+
+                    <div class="cake-top">
+                        <div class="icing"></div>
+                    </div>
+
+                    <div class="cake-middle"></div>
+
+                    <div class="cake-bottom"></div>
+
+                    <div class="cake-decoration">
+                        <span>✦</span>
+                        <span>♡</span>
+                        <span>✦</span>
+                    </div>
+
+                </div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <!-- Instructions -->
+            <p class="cake-instruction" id="cakeInstruction">
+                Light the candles and make your birthday wish.
+            </p>
+
+            <!-- Main Action -->
+            <button
+                class="cake-button"
+                id="lightCandles"
+                type="button">
+
+                Light the Candles ✨
+
+            </button>
+
+            <!-- Wish Action -->
+            <button
+                class="cake-button wish-button"
+                id="makeWish"
+                type="button"
+                hidden>
+
+                Make a Wish 💫
+
+            </button>
+
+            <!-- Surprise Message -->
+            <div class="cake-surprise" id="cakeSurprise" hidden>
+
+                <h2>Your Wish Is Sent to the Universe ✨</h2>
+
+                <p id="cakeSurpriseMessage">
+                    May every little dream in your heart
+                    find its way into reality.
+                </p>
+
+                <button
+                    class="cake-button continue-button"
+                    id="continueToMemories"
+                    type="button">
+
+                    Discover Our Memories →
+
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cake.js"></script>
+
+</body>
+
+</html>

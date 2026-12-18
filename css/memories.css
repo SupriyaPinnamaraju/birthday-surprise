@@ -1,0 +1,364 @@
+
+/* =====================================
+   MEMORIES PAGE
+===================================== */
+
+.memories-section {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    width: 100%;
+    padding: 110px 25px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.memories-eyebrow {
+    color: #f4d58d;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.memories-section h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(40px, 7vw, 72px);
+    font-weight: 500;
+    color: #fff8ff;
+    text-shadow: 0 0 25px rgba(189, 165, 255, 0.4);
+    margin: 0;
+}
+
+.memories-description {
+    max-width: 470px;
+    color: rgba(255, 248, 255, 0.7);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 15px auto 55px;
+}
+
+/* =====================================
+   MEMORY GALLERY
+===================================== */
+
+.memory-gallery {
+    width: 100%;
+    max-width: 1050px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    align-items: start;
+}
+
+.memory-card {
+    position: relative;
+    padding: 14px 14px 22px;
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f0e6f4
+    );
+    border-radius: 4px;
+    color: #38294b;
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.3),
+        0 0 25px rgba(189, 165, 255, 0.1);
+    transform: rotate(-2deg);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: memoryAppear 1s ease both;
+}
+
+.memory-card:nth-child(2) {
+    transform: rotate(2deg);
+    animation-delay: 0.2s;
+}
+
+.memory-card:nth-child(3) {
+    transform: rotate(-1deg);
+    animation-delay: 0.4s;
+}
+
+@keyframes memoryAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) rotate(0deg);
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.memory-card:hover {
+    transform: translateY(-12px) rotate(0deg) scale(1.03);
+    box-shadow:
+        0 25px 45px rgba(0, 0, 0, 0.4),
+        0 0 30px rgba(189, 165, 255, 0.2);
+}
+
+/* =====================================
+   PHOTO PLACEHOLDERS
+===================================== */
+
+.memory-photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 4.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.memory-photo span {
+    color: rgba(255, 255, 255, 0.9);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 65px;
+    text-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+}
+
+.photo-one {
+    background:
+        radial-gradient(circle at 30% 25%, #f6d6ff, transparent 35%),
+        linear-gradient(145deg, #6f4c9e, #291c53);
+}
+
+.photo-two {
+    background:
+        radial-gradient(circle at 70% 30%, #ffdca5, transparent 35%),
+        linear-gradient(145deg, #b879a8, #50325e);
+}
+
+.photo-three {
+    background:
+        radial-gradient(circle at 40% 30%, #b5a5ff, transparent 40%),
+        linear-gradient(145deg, #34406e, #17172f);
+}
+
+/* =====================================
+   PHOTO CAPTIONS
+===================================== */
+
+.memory-caption {
+    padding: 17px 5px 8px;
+}
+
+.memory-caption h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: #49335e;
+}
+
+.memory-caption p {
+    color: #75677d;
+    font-size: 10px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =====================================
+   OPEN MEMORY BUTTON
+===================================== */
+
+.memory-open {
+    margin-top: 12px;
+    padding: 9px 16px;
+    border: 1px solid #a78ac4;
+    border-radius: 30px;
+    background: transparent;
+    color: #664781;
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.memory-open:hover {
+    background: #755296;
+    color: white;
+}
+
+/* =====================================
+   MEMORY MODAL
+===================================== */
+
+.memory-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(5, 3, 18, 0.88);
+    backdrop-filter: blur(12px);
+}
+
+.memory-modal[hidden] {
+    display: none;
+}
+
+.memory-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border: 1px solid rgba(244, 213, 141, 0.4);
+    border-radius: 20px;
+    background: linear-gradient(145deg, #30204e, #100b29);
+    text-align: center;
+    box-shadow: 0 0 40px rgba(189, 165, 255, 0.2);
+    animation: memoryPopup 0.4s ease both;
+}
+
+@keyframes memoryPopup {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.memory-close {
+    position: absolute;
+    top: 10px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: #fff8ff;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.modal-photo {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.memory-modal-content h2 {
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.memory-modal-content p {
+    color: rgba(255, 248, 255, 0.8);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.memories-footer {
+    margin-top: 70px;
+}
+
+.memories-footer p {
+    color: rgba(255, 248, 255, 0.7);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.memories-continue {
+    padding: 15px 30px;
+    border: 1px solid rgba(244, 213, 141, 0.7);
+    border-radius: 50px;
+    background: linear-gradient(135deg, #bda5ff, #8057bd);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.memories-continue:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(244, 213, 141, 0.3);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 800px) {
+    .memory-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (max-width: 520px) {
+    .memories-section {
+        padding: 100px 18px 50px;
+    }
+
+    .memories-eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .memories-description {
+        margin-bottom: 35px;
+        font-size: 12px;
+    }
+
+    .memory-gallery {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        gap: 35px;
+    }
+
+    .memory-card,
+    .memory-card:nth-child(2),
+    .memory-card:nth-child(3) {
+        transform: rotate(-1deg);
+    }
+
+    .memory-card:hover {
+        transform: translateY(-8px) rotate(0deg);
+    }
+
+    .memories-footer {
+        margin-top: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .memory-card {
+        animation: none;
+    }
+}
+.memory-photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 4.5;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.memory-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.memory-card:hover .memory-photo img {
+    transform: scale(1.05);
+}

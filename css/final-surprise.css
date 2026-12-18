@@ -1,0 +1,173 @@
+
+/* FINAL SURPRISE PAGE */
+
+.final-section {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    width: 100%;
+    padding: 110px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.final-eyebrow {
+    color: #f4d58d;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.final-heading {
+    color: #fff8ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(40px, 7vw, 72px);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.final-heading span {
+    color: #d6b8ff;
+    font-style: italic;
+}
+
+.final-star {
+    color: #f4d58d;
+    font-size: 65px;
+    margin: 10px 0 20px;
+    animation: glow 3s ease-in-out infinite;
+}
+
+/* MESSAGE CARD */
+
+.final-message-card {
+    width: min(100%, 600px);
+    padding: 45px 35px;
+    margin: 10px auto 30px;
+    border: 1px solid rgba(244, 213, 141, 0.35);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.25);
+    animation: fadeInUp 1.2s ease both;
+}
+
+.final-recipient {
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.final-message {
+    color: #fff8ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 21px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.final-signature {
+    color: rgba(255, 248, 255, 0.75);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+.final-signature span {
+    color: #d6b8ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+}
+
+/* CELEBRATION BUTTON */
+
+.celebrate-button {
+    padding: 16px 32px;
+    margin: 10px;
+    border: 1px solid #f4d58d;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #f4d58d, #d6b8ff);
+    color: #211044;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.celebrate-button:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 35px rgba(244, 213, 141, 0.5);
+}
+
+.celebrate-button:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.celebration-message {
+    color: #f4d58d;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    margin: 20px 0;
+    animation: fadeInUp 1s ease both;
+}
+
+.final-footer {
+    color: rgba(255, 248, 255, 0.55);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 35px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .final-section {
+        padding: 100px 16px 45px;
+    }
+
+    .final-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .final-message-card {
+        padding: 32px 22px;
+    }
+
+    .final-recipient {
+        font-size: 26px;
+    }
+
+    .final-message {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+    .final-star {
+        font-size: 50px;
+    }
+
+    .celebration-message {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .final-star,
+    .final-message-card,
+    .celebration-message {
+        animation: none;
+    }
+
+    .celebrate-button {
+        transition: none;
+    }
+}

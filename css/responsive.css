@@ -1,0 +1,140 @@
+
+/* =====================================
+   BIRTHDAY UNIVERSE - RESPONSIVE DESIGN
+===================================== */
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+    .hero {
+        padding: 100px 35px;
+    }
+
+    .moon {
+        width: 75px;
+        height: 75px;
+        right: 9%;
+    }
+
+    .nebula {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+
+    .hero {
+        min-height: 100svh;
+        padding: 110px 22px 60px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+        letter-spacing: 3px;
+        line-height: 1.8;
+        margin-bottom: 22px;
+    }
+
+    .intro-text {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 12vw, 58px);
+        line-height: 1.1;
+    }
+
+    .birthday-message {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        line-height: 1.9;
+        margin-bottom: 30px;
+    }
+
+    .primary-button {
+        padding: 14px 24px;
+        font-size: 12px;
+    }
+
+    .moon {
+        width: 55px;
+        height: 55px;
+        top: 11%;
+        right: 8%;
+    }
+
+    .music-toggle {
+        top: 18px;
+        left: 15px;
+        padding: 9px 13px;
+        font-size: 10px;
+    }
+
+    .music-icon {
+        font-size: 15px;
+    }
+
+    .scroll-hint {
+        font-size: 10px;
+        margin-top: 28px;
+    }
+
+    .nebula {
+        width: 260px;
+        height: 260px;
+        filter: blur(75px);
+    }
+
+    .surprise-reveal {
+        padding: 20px;
+        font-size: 21px;
+        margin-top: 25px;
+    }
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 380px) {
+
+    .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .primary-button {
+        padding: 13px 19px;
+    }
+
+    .moon {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* Landscape Mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 100vh;
+        padding-top: 100px;
+        padding-bottom: 50px;
+    }
+
+    .moon {
+        width: 45px;
+        height: 45px;
+    }
+}

@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051b">
+
+    <title>A Universe Made for You ✨</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Main Universe Background -->
+    <div class="universe">
+
+        <!-- Animated Star Canvas -->
+        <canvas id="starCanvas"></canvas>
+
+        <!-- Galaxy Background Effects -->
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <!-- Floating Particles -->
+        <div id="particles"></div>
+
+        <!-- Moon -->
+        <div class="moon"></div>
+
+        <!-- Music Control -->
+        <button id="musicToggle" class="music-toggle" type="button">
+            <span class="music-icon">♫</span>
+            <span id="musicStatus">Music Off</span>
+        </button>
+
+        <!-- Background Music -->
+        <audio
+            id="backgroundMusic"
+            src="assets/music/soft-instrumental.mp3"
+            loop>
+        </audio>
+
+        <!-- Main Birthday Welcome Section -->
+        <main class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ✨ A SPECIAL UNIVERSE AWAITS YOU ✨
+                </p>
+
+                <p class="intro-text" id="introMessage">
+                    A little universe of surprises
+                </p>
+
+                <h1>
+                    Happy Birthday,
+                    <span id="recipientName">Annayya</span>
+                </h1>
+
+                <p class="birthday-message" id="birthdayMessage">
+                    Tonight, the universe celebrates YOU!
+                </p>
+
+                <p class="hero-subtitle">
+                    Somewhere between a million stars,
+                    this little universe was created just for you.
+                </p>
+
+                <!-- Start Journey Button -->
+                <button
+                    id="startJourney"
+                    class="primary-button"
+                    type="button">
+                    <span>Enter Your Universe</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <p class="scroll-hint">
+                    Made with love, just for you ♡
+                </p>
+
+            </div>
+
+        </main>
+
+        <!-- Future Surprise Sections Will Appear Here -->
+
+<!-- STAGE 2: INTERACTIVE GIFT BOX -->
+<section class="gift-section" id="giftSection">
+
+    <div class="gift-content">
+
+        <p class="gift-eyebrow">✦ A LITTLE SURPRISE FOR YOU ✦</p>
+
+        <h2>Something Special Awaits...</h2>
+
+        <p class="gift-description">
+            Every beautiful memory begins with a little surprise.
+            Are you ready to discover yours?
+        </p>
+
+        <!-- Gift Box -->
+        <div class="gift-scene" id="giftScene">
+
+            <div class="gift-box" id="giftBox">
+
+                <div class="gift-lid">
+                    <div class="lid-ribbon"></div>
+                    <div class="lid-bow"></div>
+                </div>
+
+                <div class="gift-body">
+                    <div class="gift-ribbon"></div>
+                </div>
+
+            </div>
+
+            <div class="gift-glow"></div>
+
+        </div>
+
+        <button
+            class="gift-button"
+            id="unwrapGift"
+            type="button">
+            Unwrap Your Surprise ✨
+        </button>
+
+        <!-- Hidden Birthday Message -->
+        <div class="gift-message" id="giftMessage" hidden>
+            <h3>A Little Something From the Heart 💜</h3>
+
+            <p id="giftMessageText">
+                You are one of the most important Person in my life
+            </p>
+
+            <button id="continueToCake" type="button">
+                Discover More Surprises →
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gift.js"></script>
+
+</body>
+</html>

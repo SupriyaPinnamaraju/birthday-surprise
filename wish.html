@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051b">
+
+    <title>Your Wish Is in the Universe 💜</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/wish.css">
+</head>
+
+<body>
+
+    <div class="universe">
+
+        <canvas id="starCanvas"></canvas>
+
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <div id="particles"></div>
+
+        <!-- Music Toggle -->
+        <button id="musicToggle" class="music-toggle" type="button">
+            <span class="music-icon">♫</span>
+            <span id="musicStatus">Music Off</span>
+        </button>
+
+        <audio
+            id="backgroundMusic"
+            src="assets/music/soft-instrumental.mp3"
+            loop>
+        </audio>
+
+        <!-- Magical Wish Experience -->
+        <main class="wish-section">
+
+            <div class="wish-stars">✦　✧　✦</div>
+
+            <p class="wish-eyebrow">
+                ✨ A MESSAGE FROM THE UNIVERSE ✨
+            </p>
+
+            <h1>
+                Your Wish Has Been Released
+            </h1>
+
+            <div class="wish-divider">
+                <span></span>
+                ♡
+                <span></span>
+            </div>
+
+            <div class="wish-card">
+
+                <p class="wish-greeting">
+                    To my beautiful
+                    <span id="wishRecipient">Annayyya</span>,
+                </p>
+
+                <h2>
+                    The Universe Is Celebrating You 💜
+                </h2>
+
+                <p class="wish-message" id="wishMessage">
+                    May every dream you carry find its way
+                    into reality. May your days be filled with
+                    laughter, your heart with love, and your
+                    journey with beautiful surprises.
+                </p>
+
+                <p class="wish-final">
+                    I pray that your wishes come true and that you always feel the love of those around you.
+                </p>
+
+                <div class="wish-signature">
+                    With endless love,
+                    <span id="wishSender">Your loving Sister</span>
+                </div>
+
+            </div>
+
+            <div class="wish-bottom">
+                <p>Some wishes are too beautiful to stay in the sky...</p>
+
+                <button
+                    class="wish-continue"
+                    id="continueToMemories"
+                    type="button">
+
+                    Explore Our Memories ✨
+
+                </button>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/wish.js"></script>
+
+</body>
+
+</html>

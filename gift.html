@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051b">
+
+    <title>A Special Gift for You 💜</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Existing CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Main Universe -->
+    <div class="universe">
+
+        <!-- Star Background -->
+        <canvas id="starCanvas"></canvas>
+
+        <!-- Galaxy Effects -->
+        <div class="nebula nebula-one"></div>
+        <div class="nebula nebula-two"></div>
+
+        <!-- Floating Particles -->
+        <div id="particles"></div>
+
+        <!-- Music Toggle -->
+        <button id="musicToggle" class="music-toggle" type="button">
+            <span class="music-icon">♫</span>
+            <span id="musicStatus">Music Off</span>
+        </button>
+
+        <!-- Background Music -->
+        <audio
+            id="backgroundMusic"
+            src="assets/music/soft-instrumental.mp3"
+            loop>
+        </audio>
+
+        <!-- Gift Section -->
+        <main class="gift-section" id="giftSection">
+
+            <div class="gift-content">
+
+                <p class="gift-eyebrow">
+                    ✦ A LITTLE SURPRISE FOR YOU ✦
+                </p>
+
+                <h2>Something Special Awaits...</h2>
+
+                <p class="gift-description">
+                    Every beautiful memory begins with a little surprise.
+                    Are you ready to discover yours?
+                </p>
+
+                <!-- Gift Box Scene -->
+                <div class="gift-scene" id="giftScene">
+
+                    <div class="gift-box" id="giftBox">
+
+                        <!-- Gift Lid -->
+                        <div class="gift-lid">
+
+                            <div class="lid-ribbon"></div>
+
+                            <div class="lid-bow"></div>
+
+                        </div>
+
+                        <!-- Gift Body -->
+                        <div class="gift-body">
+
+                            <div class="gift-ribbon"></div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Magical Glow -->
+                    <div class="gift-glow"></div>
+
+                </div>
+
+                <!-- Unwrap Button -->
+                <button
+                    class="gift-button"
+                    id="unwrapGift"
+                    type="button">
+
+                    Unwrap Your Surprise ✨
+
+                </button>
+
+                <!-- Hidden Message -->
+                <div class="gift-message" id="giftMessage" hidden>
+
+                    <h3>A Little Something From the Heart 💜</h3>
+
+                    <p id="giftMessageText">
+                        You are one of the most beautiful reasons
+                        this universe shines a little brighter.
+                    </p>
+
+                    <button
+                        id="continueToCake"
+                        type="button">
+
+                        Discover More Surprises →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/config.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gift.js"></script>
+
+</body>
+
+</html>

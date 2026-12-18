@@ -1,0 +1,296 @@
+
+/* LETTER PAGE */
+
+.letter-section {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.letter-eyebrow {
+    color: #f4d58d;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.letter-heading {
+    color: #fff8ff;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(38px, 6vw, 64px);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.letter-heading span {
+    color: #d6b8ff;
+}
+
+.letter-description {
+    max-width: 550px;
+    color: rgba(255, 248, 255, 0.75);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 55px;
+}
+
+/* ENVELOPE SCENE */
+
+.envelope-scene {
+    width: 320px;
+    height: 230px;
+    position: relative;
+    perspective: none;
+    margin: 20px auto 35px;
+}
+
+.letter-envelope {
+    width: 100%;
+    height: 190px;
+    position: absolute;
+    bottom: 0;
+    background: #b99ad9;
+    border-radius: 8px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d3b9ed;
+    border-radius: 8px;
+}
+
+.letter-paper {
+    position: absolute;
+    z-index: 2;
+    width: 88%;
+    height: 170px;
+    left: 6%;
+    bottom: 10px;
+    padding: 20px 18px;
+    overflow: hidden;
+    background: #fff8ed;
+    color: #46334f;
+    border-radius: 5px;
+    text-align: left;
+    transition: transform 1.2s ease, height 1.2s ease;
+}
+
+.letter-greeting {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.letter-content {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.letter-closing {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    margin-top: 14px;
+    line-height: 1.6;
+}
+
+.letter-closing span {
+    font-weight: bold;
+    color: #815b9e;
+}
+
+/* ENVELOPE FRONT */
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    background: #b99ad9;
+    clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 0 0 8px 8px;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105px;
+    z-index: 4;
+    background: #d8c2ed;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transition: transform 0.9s ease;
+}
+
+.envelope-seal {
+    position: absolute;
+    z-index: 5;
+    top: 82px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #f4d58d;
+    color: #704b83;
+    font-size: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    transition: opacity 0.4s ease;
+}
+
+/* OPEN ENVELOPE */
+
+
+/* OPEN ENVELOPE */
+
+.letter-envelope.opened .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.letter-envelope.opened .envelope-seal {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Expanded reading sheet */
+
+.letter-envelope.opened .letter-paper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    bottom: auto;
+
+    width: min(88vw, 600px);
+    height: 70vh;
+    max-height: 650px;
+    min-height: 250px;
+
+    transform: translate(-50%, -50%);
+
+    padding: 35px 30px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    z-index: 9999;
+
+    background: #fff8ed;
+    color: #46334f;
+
+    border-radius: 10px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.6);
+
+    scrollbar-width: thin;
+    scrollbar-color: #b99ad9 #fff8ed;
+
+    overscroll-behavior: contain;
+}
+
+.letter-paper::-webkit-scrollbar {
+    width: 7px;
+}
+
+.letter-paper::-webkit-scrollbar-thumb {
+    background: #b99ad9;
+    border-radius: 10px;
+}
+
+.letter-paper::-webkit-scrollbar-track {
+    background: #fff8ed;
+}
+
+/* Better reading typography */
+
+.letter-paper .letter-greeting {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.letter-paper .letter-content {
+    font-size: 19px;
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.letter-paper .letter-closing {
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+
+
+/* BUTTONS */
+
+.letter-button {
+    padding: 14px 30px;
+    border: 1px solid rgba(244, 213, 141, 0.8);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff8ff;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 8px;
+}
+
+.letter-button:hover {
+    background: #f4d58d;
+    color: #211044;
+    box-shadow: 0 0 25px rgba(244, 213, 141, 0.4);
+    transform: translateY(-3px);
+}
+
+.letter-button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* MOBILE */
+
+
+@media (max-width: 480px) {
+    .letter-section {
+        padding: 90px 15px 50px;
+    }
+
+    .letter-description {
+        font-size: 13px;
+        margin-bottom: 35px;
+    }
+
+    .envelope-scene {
+        width: 285px;
+        height: 220px;
+    }
+
+    .letter-envelope {
+        height: 175px;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .envelope-flap,
+    .letter-paper,
+    .envelope-seal,
+    .letter-button {
+        transition: none;
+    }
+}

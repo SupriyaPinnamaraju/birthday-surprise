@@ -1,0 +1,669 @@
+
+/* =====================================
+   BIRTHDAY UNIVERSE - MAIN STYLES
+   Theme: Midnight Magic
+===================================== */
+
+:root {
+    --midnight: #08051b;
+    --deep-purple: #211044;
+    --purple: #8d63d9;
+    --lavender: #bda5ff;
+    --gold: #f4d58d;
+    --white: #fff8ff;
+    --soft-white: rgba(255, 248, 255, 0.75);
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: var(--midnight);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Universe */
+.universe {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 110%,
+            rgba(94, 47, 150, 0.45),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 10% 15%,
+            rgba(65, 35, 120, 0.35),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #08051b,
+            #100a2b,
+            #160d32,
+            #08051b
+        );
+}
+
+/* Star Canvas */
+#starCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Nebula Effects */
+.nebula {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.18;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.nebula-one {
+    top: -180px;
+    left: -150px;
+    background: #8746d8;
+}
+
+.nebula-two {
+    right: -180px;
+    bottom: -180px;
+    background: #5636c9;
+}
+
+/* Floating Particles */
+#particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--lavender);
+    box-shadow: 0 0 12px var(--lavender);
+    animation: particleRise 12s linear infinite;
+}
+
+/* Moon */
+.moon {
+    position: absolute;
+    top: 12%;
+    right: 13%;
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #fff5d5,
+        #e9c9ff
+    );
+
+    box-shadow:
+        0 0 25px rgba(255, 230, 190, 0.5),
+        0 0 70px rgba(189, 165, 255, 0.35);
+
+    animation: moonFloat 6s ease-in-out infinite;
+    z-index: 2;
+}
+
+/* Music Toggle */
+.music-toggle {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 11px 18px;
+
+    color: var(--white);
+    font-family: inherit;
+    font-size: 12px;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+
+    backdrop-filter: blur(12px);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.music-toggle:hover {
+    background: rgba(189, 165, 255, 0.18);
+    border-color: var(--lavender);
+    transform: translateY(-2px);
+}
+
+.music-icon {
+    font-size: 18px;
+    color: var(--gold);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    z-index: 3;
+
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 24px;
+    text-align: center;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+    animation: fadeIn 1.5s ease both;
+}
+
+/* Small Heading */
+.eyebrow {
+    margin-bottom: 25px;
+
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 5px;
+}
+
+/* Intro */
+.intro-text {
+    margin-bottom: 15px;
+
+    color: var(--lavender);
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+/* Main Birthday Title */
+.hero h1 {
+    margin-bottom: 20px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: var(--gold);
+    font-weight: 600;
+
+    text-shadow:
+        0 0 15px rgba(244, 213, 141, 0.3),
+        0 0 40px rgba(244, 213, 141, 0.15);
+}
+
+/* Birthday Message */
+.birthday-message {
+    margin-bottom: 20px;
+
+    color: var(--lavender);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-style: italic;
+}
+
+/* Subtitle */
+.hero-subtitle {
+    max-width: 520px;
+    margin: 0 auto 38px;
+
+    color: var(--soft-white);
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 2;
+}
+
+/* Primary Button */
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 16px 32px;
+
+    color: #211044;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    background: linear-gradient(
+        135deg,
+        #f4d58d,
+        #fff0c2
+    );
+
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 20px rgba(244, 213, 141, 0.25),
+        0 0 50px rgba(244, 213, 141, 0.1);
+
+    transition: 0.35s ease;
+}
+
+.primary-button:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 0 30px rgba(244, 213, 141, 0.5),
+        0 0 70px rgba(244, 213, 141, 0.2);
+}
+
+.button-arrow {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.primary-button:hover .button-arrow {
+    transform: translateX(5px);
+}
+
+/* Footer Hint */
+.scroll-hint {
+    margin-top: 35px;
+
+    color: rgba(255, 248, 255, 0.55);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* Surprise Reveal */
+.surprise-reveal {
+    max-width: 500px;
+    margin: 35px auto 0;
+    padding: 25px;
+
+    color: var(--white);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    line-height: 1.6;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(189, 165, 255, 0.3);
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 35px rgba(141, 99, 217, 0.15);
+}
+
+/* Hidden Elements */
+.hidden {
+    display: none;
+}
+
+/* Accessibility */
+button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =====================================
+   STAGE 2 - MAGICAL GIFT BOX
+===================================== */
+
+.gift-section {
+    position: relative;
+    z-index: 3;
+    min-height: 100vh;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(76, 39, 125, 0.22),
+        transparent 65%
+    );
+}
+
+.gift-content {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+}
+
+.gift-eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.gift-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.gift-description {
+    max-width: 470px;
+    margin: 0 auto;
+    color: var(--soft-white);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Gift Scene */
+
+.gift-scene {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    margin: 45px auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+/* Gift Box */
+
+.gift-box {
+    position: relative;
+    width: 180px;
+    height: 145px;
+    transform-style: preserve-3d;
+    animation: giftFloat 4s ease-in-out infinite;
+    z-index: 2;
+}
+
+/* Gift Body */
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 180px;
+    height: 115px;
+    background: linear-gradient(
+        135deg,
+        #8b54bd,
+        #4a237c,
+        #321454
+    );
+    border: 1px solid rgba(255, 220, 150, 0.5);
+    border-radius: 5px 5px 12px 12px;
+    box-shadow:
+        inset 0 0 25px rgba(255,255,255,0.08),
+        0 20px 45px rgba(0,0,0,0.4);
+}
+
+/* Vertical Ribbon */
+
+.gift-ribbon {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 32px;
+    height: 100%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        90deg,
+        #c89b48,
+        #ffe6a2,
+        #bd8a36
+    );
+    box-shadow: 0 0 12px rgba(244, 213, 141, 0.2);
+}
+
+/* Gift Lid */
+
+.gift-lid {
+    position: absolute;
+    top: 10px;
+    left: -9px;
+    width: 198px;
+    height: 38px;
+    z-index: 3;
+
+    background: linear-gradient(
+        135deg,
+        #a66bd2,
+        #6d3b9f,
+        #432064
+    );
+
+    border: 1px solid rgba(255, 220, 150, 0.65);
+    border-radius: 5px;
+
+    transform-origin: left center;
+    transition: transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Lid Ribbon */
+
+.lid-ribbon {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 32px;
+    height: 100%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        90deg,
+        #c89b48,
+        #ffe6a2,
+        #bd8a36
+    );
+}
+
+/* Bow */
+
+.lid-bow {
+    position: absolute;
+    width: 60px;
+    height: 28px;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.lid-bow::before,
+.lid-bow::after {
+    content: "";
+    position: absolute;
+    width: 28px;
+    height: 20px;
+    border: 5px solid #f4d58d;
+    border-radius: 50% 50% 10% 50%;
+}
+
+.lid-bow::before {
+    left: 0;
+    transform: rotate(25deg);
+}
+
+.lid-bow::after {
+    right: 0;
+    transform: rotate(65deg) scaleX(-1);
+}
+
+/* Gift Glow */
+
+.gift-glow {
+    position: absolute;
+    width: 240px;
+    height: 100px;
+    bottom: 20px;
+    background: rgba(171, 104, 255, 0.35);
+    filter: blur(45px);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Gift Button */
+
+.gift-button {
+    padding: 15px 30px;
+    border: 1px solid var(--gold);
+    border-radius: 40px;
+    background: linear-gradient(135deg, #f4d58d, #fff0c2);
+    color: #211044;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.gift-button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 30px rgba(244, 213, 141, 0.35);
+}
+
+/* Gift Message */
+
+.gift-message {
+    max-width: 500px;
+    margin: 35px auto 0;
+    padding: 30px 25px;
+    border: 1px solid rgba(244, 213, 141, 0.4);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(15px);
+    animation: fadeInUp 1s ease both;
+}
+
+.gift-message h3 {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.gift-message p {
+    color: var(--soft-white);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.gift-message button {
+    margin-top: 22px;
+    padding: 12px 22px;
+    border: 1px solid var(--lavender);
+    border-radius: 30px;
+    background: rgba(189,165,255,0.12);
+    color: var(--white);
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.gift-message button:hover {
+    background: rgba(189,165,255,0.25);
+    transform: translateY(-3px);
+}
+
+/* Gift Floating Animation */
+
+@keyframes giftFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .gift-section {
+        padding: 80px 18px;
+    }
+
+    .gift-scene {
+        transform: scale(0.9);
+        margin: 30px auto 10px;
+    }
+
+    .gift-message {
+        padding: 23px 18px;
+    }
+}
+
+/* Gift Opening Animation */
+
+.gift-box.opened .gift-lid {
+    transform: translate(-15px, -75px) rotate(-25deg);
+}
+
+.gift-box.opened {
+    animation: none;
+}
+
+.gift-box.opened .gift-body {
+    box-shadow:
+        0 0 25px rgba(244, 213, 141, 0.4),
+        0 0 60px rgba(244, 213, 141, 0.25);
+}
+
+.gift-scene.opened .gift-glow {
+    background: rgba(244, 213, 141, 0.65);
+    filter: blur(60px);
+    transform: scale(1.4);
+    transition: all 1s ease;
+}
+
