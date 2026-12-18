@@ -360,3 +360,32 @@
         transform: translateX(-50%);
     }
 }
+
+/* MOBILE CONTINUE BUTTON VISIBILITY FIX */
+@media screen and (max-width: 480px) {
+
+    #continueToFinal:not([hidden]) {
+        display: block !important;
+        position: fixed !important;
+        left: 50% !important;
+        top: auto !important;
+        bottom: 20px !important;
+        transform: translateX(-50%) !important;
+        z-index: 2147483647 !important;
+
+        width: auto !important;
+        min-width: 210px;
+        max-width: calc(100vw - 30px);
+
+        padding: 14px 20px !important;
+        margin: 0 !important;
+
+        background: #704b83 !important;
+        color: white !important;
+        border-radius: 30px;
+        font-size: 13px;
+        white-space: nowrap;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+}
